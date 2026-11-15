@@ -1,5 +1,9 @@
 # J3D Shape Keys Converter
 
+> **Deprecated:** This add-on is no longer maintained. Its functionality has
+> been integrated into [**j3d_bmd_io**](https://github.com/Avatarus-one/j3d_bmd_io), which now supports BLS shape keys,
+> BLK shape-key animations and more.
+
 A Blender add-on that imports shape key data from J3D `.bls` files onto 
 a selected scene mesh and exports selected Blender shape keys back to `.bls`.
 
